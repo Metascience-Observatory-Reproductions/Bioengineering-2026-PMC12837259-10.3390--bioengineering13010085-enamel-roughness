@@ -1,0 +1,7 @@
+series,table,stage,file_values,vertices_read,agree_reproduced,reproduced_read,agree_other,other_read,median_abs_diff_um,tolerance_um
+Ra initial - sapphire,S4,1,100,87,86,86,1,1,0.0088,0.03
+Ra after debracketing - sapphire,S4,2,100,99,96,98,1,1,0.0074,0.03
+Ra after remineralization - sapphire,S4,3,100,99,99,99,0,0,0.0063,0.03
+Ra initial - metallic,S5,1,100,99,98,98,1,1,0.0072,0.03
+Ra after debracketing - metallic,S5,2,100,99,98,98,1,1,0.0051,0.03
+Ra after remineralization - metallic,S5,3,100,99,98,98,1,1,0.0063,0.03
