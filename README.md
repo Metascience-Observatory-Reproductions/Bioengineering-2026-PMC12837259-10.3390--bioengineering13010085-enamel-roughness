@@ -276,6 +276,7 @@ cover the rest of the reproduction.
 | `compare.csv` | per row: stream position, Ra and difference, each as published, generated and diff |
 | `checks.py` | observations 1–9 (no generator needed) |
 | `make_overlays.py` | reads Figure 10 from the article PDF (in `sources/`, not committed), writes the overlay, `figure_comparison.csv` and `figure10_read_values.csv` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv`, `figure10_read_values.csv` | Figure 10 reading: per series, and per tooth |
 | `overlays/figure_10_overlay.png` | Figure 10 as published and with the table values drawn on it |
 | `make_readme_table.py` | prints the "Published vs generated" table from `compare.csv` |
@@ -289,7 +290,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs the article PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
